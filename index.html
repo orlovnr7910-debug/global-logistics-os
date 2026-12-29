@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#101e32"><meta name="description" content="Global Logistics OS — единый центр управления логистикой"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Global Logistics OS"><link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<title>Global Logistics OS</title>
+<style>
+:root{--navy:#101e32;--blue:#2563eb;--bg:#f3f6fb;--ink:#17243a;--muted:#718096;--line:#e5eaf1;--card:#fff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
+header{background:var(--navy);color:white;padding:18px 18px 22px;border-radius:0 0 24px 24px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.04em;font-size:13px}.logo{width:38px;height:38px;border-radius:12px;background:#2563eb;display:grid;place-items:center;font-size:21px}
+.top{display:flex;justify-content:space-between;align-items:center}.sub{color:#b7c7da;font-size:12px;margin-top:3px}.welcome{margin-top:22px;font-size:26px;font-weight:750}.date{font-size:12px;color:#b7c7da;margin-top:4px}
+main{padding:18px 15px 100px;max-width:760px;margin:auto}.section-head{display:flex;justify-content:space-between;align-items:center;margin:20px 2px 12px}.section-head h2{font-size:17px;margin:0}.hint{font-size:11px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.card{background:var(--card);border:1px solid var(--line);border-radius:17px;padding:15px;box-shadow:0 3px 12px #17243a08}.metric{font-size:26px;font-weight:750;margin:8px 0 2px}.muted{color:var(--muted);font-size:12px}.ico{font-size:20px}.wide{margin-top:12px}.task{display:flex;gap:11px;align-items:center;padding:13px 0;border-bottom:1px solid var(--line)}.task:last-child{border:0}.task input{width:19px;height:19px;accent-color:var(--blue)}.task.done span{text-decoration:line-through;color:#9aa5b5}
+.quick{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.quick button{background:white;border:1px solid var(--line);border-radius:14px;padding:12px 4px;color:var(--ink);font-size:11px}.quick b{display:block;font-size:20px;margin-bottom:6px}
+.panel{display:none}.panel.active{display:block}.listrow{display:flex;align-items:center;gap:12px;padding:14px 0;border-bottom:1px solid var(--line)}.listrow:last-child{border:0}.listicon{width:40px;height:40px;background:#edf3ff;border-radius:13px;display:grid;place-items:center;font-size:19px}.listrow strong{display:block;font-size:14px}.listrow small{color:var(--muted)}
+button{cursor:pointer}.primary{background:var(--blue);color:#fff;border:0;border-radius:12px;padding:12px 15px;font-weight:650;width:100%;margin-top:12px}
+.search{width:100%;padding:13px 14px;border:1px solid var(--line);border-radius:12px;margin:10px 0;background:white;font-size:15px}
+nav{position:fixed;bottom:0;left:0;right:0;background:#ffffffed;backdrop-filter:blur(12px);border-top:1px solid var(--line);display:flex;justify-content:space-around;padding:8px 4px max(8px,env(safe-area-inset-bottom));z-index:5}
+nav button{border:0;background:none;color:#778397;font-size:10px;display:flex;flex-direction:column;align-items:center;gap:4px;min-width:52px;padding:5px}nav button strong{font-size:20px;font-weight:500}nav button.active{color:var(--blue);font-weight:700}
+.notice{background:#fff8e7;border:1px solid #f5dfaa;color:#735315;border-radius:13px;padding:12px;font-size:12px;line-height:1.45;margin-top:13px}
+.tag{display:inline-block;background:#eaf1ff;color:#2453a6;border-radius:20px;padding:5px 9px;font-size:11px;font-weight:650}
+input,button{font-family:inherit}
+@media(min-width:700px){header{padding-left:max(22px,calc((100% - 720px)/2));padding-right:max(22px,calc((100% - 720px)/2))}.grid{grid-template-columns:repeat(4,1fr)}nav{max-width:760px;left:50%;transform:translateX(-50%);border:1px solid var(--line);border-radius:18px 18px 0 0;width:100%}}
+</style></head>
+<body>
+<header><div class="top"><div class="brand"><div class="logo">🌐</div><div>GLOBAL LOGISTICS OS<div class="sub">Единый центр управления</div></div></div><div>🔔</div></div><div class="welcome" id="welcome">Добро пожаловать</div><div class="date">Рабочая панель • мобильная версия</div></header>
+<main>
+<section class="panel active" id="home">
+<div class="section-head"><h2>Обзор бизнеса</h2><span class="hint">Данные появятся после интеграции</span></div>
+<div class="grid">
+<div class="card"><div class="ico">👥</div><div class="metric">—</div><div class="muted">Клиенты</div></div>
+<div class="card"><div class="ico">🤝</div><div class="metric">—</div><div class="muted">Активные сделки</div></div>
+<div class="card"><div class="ico">☑️</div><div class="metric">—</div><div class="muted">Задачи сегодня</div></div>
+<div class="card"><div class="ico">🌐</div><div class="metric">—</div><div class="muted">Рыночные сигналы</div></div>
+</div>
+<div class="section-head"><h2>Быстрые действия</h2></div>
+<div class="quick"><button onclick="switchTab('crm')"><b>＋</b>Клиент</button><button onclick="switchTab('sales')"><b>＋</b>Сделка</button><button onclick="switchTab('cargo')"><b>＋</b>Перевозка</button><button onclick="switchTab('market')"><b>⌕</b>Рынок</button></div>
+<div class="section-head"><h2>Мои приоритеты</h2><span class="tag">Демо-список</span></div>
+<div class="card">
+<label class="task"><input type="checkbox"><span>Связаться с клиентом</span></label>
+<label class="task"><input type="checkbox"><span>Подготовить расчёт ставки</span></label>
+<label class="task"><input type="checkbox"><span>Проверить ответ по предложению</span></label>
+</div>
+<div class="card wide"><div class="ico">✨</div><h3 style="margin:8px 0 5px">AI-помощник</h3><div class="muted">Анализ клиентов, сделок, маршрутов и рыночных изменений в одном месте.</div><button class="primary" onclick="switchTab('ai')">Открыть помощника</button></div>
+<div class="notice">Это первая автономная демонстрационная версия. Реальные данные Pipedrive, почты и внешних источников ещё не подключены.</div>
+</section>
+<section class="panel" id="crm"><div class="section-head"><h2>Клиенты и CRM</h2><span class="tag">Модуль</span></div><input class="search" placeholder="Поиск компании или контакта"><div class="card"><div class="listrow"><div class="listicon">🏢</div><div><strong>Карточка компании</strong><small>Реквизиты, специализация, сайт, география</small></div></div><div class="listrow"><div class="listicon">👤</div><div><strong>Контакты и ЛПР</strong><small>Телефоны, почта, должности, история общения</small></div></div><div class="listrow"><div class="listicon">📈</div><div><strong>Сделки и задачи</strong><small>Воронка, ставки, следующий шаг</small></div></div></div><div class="notice">После интеграции здесь появятся реальные компании и контакты из CRM.</div></section>
+<section class="panel" id="market"><div class="section-head"><h2>Рынок и аналитика</h2><span class="tag">Модуль</span></div><div class="card"><div class="listrow"><div class="listicon">📰</div><div><strong>Новости логистики</strong><small>Россия—Китай и международные перевозки</small></div></div><div class="listrow"><div class="listicon">📊</div><div><strong>Тарифы и ставки</strong><small>Изменения стоимости с источниками и датами</small></div></div><div class="listrow"><div class="listicon">🚆</div><div><strong>Маршруты и переходы</strong><small>Терминалы, задержки, ограничения</small></div></div><div class="listrow"><div class="listicon">⚖️</div><div><strong>Таможня и регулирование</strong><small>Документы, правила и риски</small></div></div><div class="listrow"><div class="listicon">🎯</div><div><strong>Возможности продаж</strong><small>Новые грузопотоки и потенциальные клиенты</small></div></div></div><div class="notice">Рыночные материалы будут сопровождаться ссылками, датами и пометкой достоверности.</div></section>
+<section class="panel" id="cargo"><div class="section-head"><h2>Перевозки</h2></div><div class="card"><div class="listrow"><div class="listicon">📦</div><div><strong>Заявки и грузы</strong><small>Отправитель, получатель, тип груза</small></div></div><div class="listrow"><div class="listicon">🚢</div><div><strong>Контейнеры</strong><small>Номера, статусы и местоположение</small></div></div><div class="listrow"><div class="listicon">🗺️</div><div><strong>Маршруты</strong><small>Станции, терминалы, этапы движения</small></div></div><div class="listrow"><div class="listicon">📄</div><div><strong>Документы</strong><small>Заявки, накладные, договоры</small></div></div></div></section>
+<section class="panel" id="sales"><div class="section-head"><h2>Продажи и ставки</h2></div><div class="card"><div class="listrow"><div class="listicon">🧭</div><div><strong>Воронка продаж</strong><small>Новый клиент → контакт → ставка → переговоры → перевозка</small></div></div><div class="listrow"><div class="listicon">🧮</div><div><strong>Калькулятор ставки</strong><small>Себестоимость, маржа, предложение</small></div></div><div class="listrow"><div class="listicon">📬</div><div><strong>Контроль предложений</strong><small>Отправлено, ожидает ответа, follow-up</small></div></div></div></section>
+<section class="panel" id="ai"><div class="section-head"><h2>AI-помощник</h2></div><div class="card"><div style="font-size:30px">🤖</div><h3>Помощник Global Logistics OS</h3><p class="muted">Будет анализировать подключённые данные, находить риски и предлагать следующие действия.</p><input class="search" placeholder="Например: какие сделки требуют внимания?"><button class="primary" onclick="alert('AI-помощник подключается на следующем этапе интеграции.')">Отправить запрос</button></div></section>
+</main>
+<nav>
+<button class="active" data-tab="home" onclick="switchTab('home')"><strong>⌂</strong>Главная</button>
+<button data-tab="crm" onclick="switchTab('crm')"><strong>♙</strong>Клиенты</button>
+<button data-tab="market" onclick="switchTab('market')"><strong>▤</strong>Рынок</button>
+<button data-tab="cargo" onclick="switchTab('cargo')"><strong>▣</strong>Перевозки</button>
+<button data-tab="ai" onclick="switchTab('ai')"><strong>✧</strong>AI</button>
+</nav>
+<script>
+function switchTab(id){document.querySelectorAll('.panel').forEach(p=>p.classList.toggle('active',p.id===id));document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('active',b.dataset.tab===id));const names={home:'Добро пожаловать',crm:'Клиенты и CRM',market:'Рынок и аналитика',cargo:'Перевозки',sales:'Продажи и ставки',ai:'AI-помощник'};document.getElementById('welcome').textContent=names[id]||'Global Logistics OS';window.scrollTo(0,0)}
+if('serviceWorker'in navigator && location.protocol.startsWith('http'))navigator.serviceWorker.register('./sw.js').catch(()=>{});
+</script></body></html>
